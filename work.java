@@ -88,20 +88,90 @@
 //     }
 // }
 
-import java.util.Scanner ;
+// import java.util.Scanner ;
 
+// class Main{
+//     public static void main(String[] args){
+//         Scanner calci = new Scanner(System.in);
+//         System.out.println("Enter a value");
+//         boolean value = calci.nextBoolean();
+
+//         if  (value == true){
+//         System.out.println("value is true");
+//     }
+//         else{
+//             System.out.println("value is wrong");
+//         }
+
+//     }
+// }
+
+ 
+import java.util.Scanner ;
 class Main{
     public static void main(String[] args){
-        Scanner calci = new Scanner(System.in);
-        System.out.println("Enter a value");
-        boolean value = calci.nextBoolean();
+        Scanner pp = new Scanner(System.in);
+        System.out.println("Enter Name :");
+        String name = pp.nextLine();
 
-        if  (value == true){
-        System.out.println("value is true");
-    }
-        else{
-            System.out.println("value is wrong");
+        System.out.println("Enter Age :");
+        int age = pp.nextInt();
+
+        System.out.println("Enter your City :");
+        String city = pp.nextLine();
+
+        System.out.println("Enter College :");
+        String college = pp.nextLine();
+
+        System.out.println("Enter Percentage :");
+        double percentage = pp.nextDouble();
+
+        System.out.println("\n--- Personal Profile ---");
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("City: " + city);
+        System.out.println("College: " + college);
+        System.out.println("Percentage: " + percentage);
+
+        if (percentage >= 60) {
+            System.out.println("Result: Passed with First Division");
+        } else {
+            System.out.println("Result: Needs Improvement");
         }
+    }
+}  
 
+
+import java.util.Scanner ;
+class Main{
+    public static void main(String[] args){
+        Scanner pp = new Scanner(System.in);
+        System.out.println("Enter Name :");
+        String name = pp.nextLine();
+
+        System.out.println("Enter Age :");
+        int age = pp.nextInt();
+
+        System.out.println("Enter your City :");
+        String city = pp.nextLine();
+
+        System.out.println("Enter College :");
+        String college = pp.nextLine();
+
+        System.out.println("Enter Percentage :");
+        double percentage = pp.nextDouble();
+
+        System.out.println("\n--- Personal Profile ---");
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("City: " + city);
+        System.out.println("College: " + college);
+        System.out.println("Percentage: " + percentage);
+
+        if (percentage >= 60) {
+            System.out.println("Result: Passed with First Division");
+        } else {
+            System.out.println("Result: Needs Improvement");
+        }
     }
 }
